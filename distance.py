@@ -1,4 +1,3 @@
-#comment
 gravity = 1.62
 time = 5
 distance = 0.5 * gravity * time ** 2
